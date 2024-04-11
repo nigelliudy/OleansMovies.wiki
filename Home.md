@@ -155,6 +155,7 @@ Next objective is to update an existing movie at id: 17
 
 ![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/228c6efd-d8d9-408a-b6ab-9f426570c580)
 
+
 2. Run the query ```Update_Movie```
 3. Confirm the name of movie has changed for id: 17
 
