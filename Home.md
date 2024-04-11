@@ -1,4 +1,6 @@
-Welcome to the OleansMovies wiki!
+# Welcome
+
+Note that this solution was built in [Rider](https://www.jetbrains.com/rider/) but works in Visual Studio 2022 Community.
 
 [See detailed walkthrough here](https://github.com/nigelliudy/OleansMovies/wiki#detailed-walkthrough-of-movie-creation-duplicate-update-and-searching)
 
