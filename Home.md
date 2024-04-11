@@ -167,6 +167,7 @@ Next objective is to search by name (or genre) that contain the search term
 1. Confirm that the variables "searchName" and "searchGenre" are present
 
 ![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/9c15e267-ec69-4d63-ad1f-b1330db5c1da)
+
 2. Run the ```Movies_Search``` to match movie names containing "searchName" substring
 3. Run the ```Movies_Genre``` to match movie genres containing "searchGenre" substring
 4. Note that "movies_list" is being reused, hence result's property display "movies_list" for the above searches.
