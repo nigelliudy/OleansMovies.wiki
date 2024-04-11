@@ -7,9 +7,11 @@ Welcome to the OleansMovies wiki!
 As a quick start guide, this application can be tested at "http://localhost:6600/ui/playground"
 ![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/fbca2fa9-ba01-411e-b5c7-44a393ce893b)
 
-Run the highlighted application project (silo local) before browsing to the playground UI.
+Ensure that movies.json is copied to the bin directory when running the highlighted application project (silo local). After that, browse to the playground UI.
 
 ![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/8172930d-b247-47a1-8c3d-5961d3f7fdff)
+![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/1f8829e0-f648-451c-a9b9-3b4b8f18c7e1)
+
 
 # GraphQL playground queries and variables
 
@@ -174,8 +176,3 @@ Next objective is to search by name (or genre) that contain the search term
 ![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/d0688ece-d01c-465b-93de-b6b2a4bca2f1)
 
 Screenshot example of running ```Movies_Search```
-
-
-
-
-
