@@ -146,12 +146,27 @@ query Movies_List {
 2. Confirm that the id for both instances of "New Duplication Movie" are different.
 ![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/342951f0-21d1-4f50-a93e-5264c9522599)
 
+***
+
 Next objective is to update an existing movie at id: 17
 1. Confirm that the variables has "updateMovie" like so
 ![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/228c6efd-d8d9-408a-b6ab-9f426570c580)
 2. Run the query ```Update_Movie```
 3. Confirm the name of movie has changed for id: 17
 ![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/b7d4c5a9-22aa-44e0-9218-c73ca6b75b7b)
+
+***
+
+Next objective is to search by name (or genre) that contain the search term
+1. Confirm that the variables "searchName" and "searchGenre" are present
+![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/9c15e267-ec69-4d63-ad1f-b1330db5c1da)
+2. Run the ```Movies_Search``` to match movie names containing "searchName" substring
+3. Run the ```Movies_Genre``` to match movie genres containing "searchGenre" substring
+4. * Note that "movies_list" is being reused hence the result's property is the same for the above searches.
+![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/d0688ece-d01c-465b-93de-b6b2a4bca2f1)
+
+Screenshot example of running ```Movies_Search```
+
 
 
 
