@@ -4,4 +4,77 @@ As a quick start guide, this application can be tested at "http://localhost:6600
 ![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/fbca2fa9-ba01-411e-b5c7-44a393ce893b)
 
 Run the highlighted application project before browsing to the playground UI.
+
 ![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/8172930d-b247-47a1-8c3d-5961d3f7fdff)
+
+Use the following as example queries in playground
+`query Home {
+    home_top_5 {
+      name,
+      rate,
+      image
+    },
+    movies_list(type: "search", search_name: "Dark Knight") {
+      id,
+      key,
+    	name,
+      description,
+      genres,
+      image
+    }
+}
+
+query Movies_List {
+    home(top: 2) {
+      name,
+      image,
+      rate
+    },
+    movies_list(type: "list") {
+      name
+    }
+}
+
+query Movies_Search($searchName: String!) {
+    movies_list(type: "search", search_name: $searchName) {
+      name,
+      description,
+    },
+}
+
+query Movies_Genre($searchGenre: String!) {
+    movies_list(type: "filter_by_genres", search_genres: $searchGenre) {
+      name,
+      description,
+    	genres,
+      rate,
+      image
+    }
+}
+
+mutation Create_Movie($newMovie: MovieInput!) {
+    create(movie: $newMovie) {
+      id,
+      name,
+      genres
+    }
+}
+
+mutation Update_Movie($updateMovie: MovieInput!) {
+    update(movie: $updateMovie) {
+      id,
+      name,
+      genres
+    }
+}
+
+query Movie_Detail($detailMovieId: Int!) {
+    movie_detail(id: $detailMovieId) {
+      id,
+      key,
+    	name,
+      description,
+      genres,
+      image
+    }
+}`
