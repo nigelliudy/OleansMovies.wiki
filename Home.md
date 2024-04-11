@@ -123,3 +123,8 @@ query Movie_Detail($detailMovieId: Int!) {
   }
 }
 ```
+# Detailed walkthrough of movie creation, duplicate, update and listing
+
+![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/5d32f0f2-3383-49c0-a4b8-2630636c1851)
+The objective is to add a movie titled "New Duplication Movie", attempt to add the same movie again, update a another movie, and list all movies.
+1. 
