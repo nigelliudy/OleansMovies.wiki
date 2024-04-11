@@ -11,8 +11,9 @@ Run the highlighted application project before browsing to the playground UI.
 
 # GraphQL playground queries and variables
 
-Use the following as example queries in playground
-`
+## Use the following as example queries in playground
+
+***
 query Home {
     home_top_5 {
       name,
@@ -83,4 +84,40 @@ query Movie_Detail($detailMovieId: Int!) {
       image
     }
 }
-`
+***
+## Then use these as example variables in playground
+***
+{
+  "searchName": "the",
+  "searchGenre": "drama",
+  "detailMovieId": 17,
+  "newMovie": {
+    "id": 0,
+    "key": "duplicating-newmovie",
+    "name": "New Duplication Movie",
+    "description": "A movie that keeps on duplicating endlessly.",
+    "genres": [
+        "horror",
+        "comedy",
+        "drama"
+    ],
+    "rate": "1.0",
+    "length": "1hr 1mins",
+    "image": "duplicate-new.jpg"
+  },
+  "updateMovie": {
+    "id": 17,
+    "key": "running-away",
+    "name": "Running Away",
+    "description": "Changed from running scared to running away.",
+    "genres": [
+        "action",
+        "crime",
+        "drama"
+    ],
+    "rate": "7.4",
+    "length": "2hr 2mins",
+    "image": "running-away.jpg"
+  }
+}
+***
