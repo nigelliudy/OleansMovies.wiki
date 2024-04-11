@@ -1,5 +1,7 @@
 Welcome to the OleansMovies wiki!
 
+Here is a link to the wiki page [GitHub Pages](https://github.com/nigelliudy/OleansMovies/wiki/Home)
+
 # Quick start
 
 As a quick start guide, this application can be tested at "http://localhost:6600/ui/playground"
