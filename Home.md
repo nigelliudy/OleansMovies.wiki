@@ -13,7 +13,7 @@ Run the highlighted application project before browsing to the playground UI.
 
 ## Use the following as example queries in playground
 
-***
+```
 query Home {
     home_top_5 {
       name,
@@ -84,9 +84,9 @@ query Movie_Detail($detailMovieId: Int!) {
       image
     }
 }
-***
+```
 ## Then use these as example variables in playground
-***
+```
 {
   "searchName": "the",
   "searchGenre": "drama",
@@ -120,4 +120,4 @@ query Movie_Detail($detailMovieId: Int!) {
     "image": "running-away.jpg"
   }
 }
-***
+```
