@@ -123,14 +123,14 @@ query Movie_Detail($detailMovieId: Int!) {
   }
 }
 ```
-# Detailed walkthrough of movie creation, duplicate, update and listing
+# Detailed walkthrough of movie creation, duplicate, update and searching
 
 ![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/5d32f0f2-3383-49c0-a4b8-2630636c1851)
 
 The objective is to add a movie titled "New Duplication Movie", attempt to add the same movie again, update a another movie, and list all movies.
-1. Click on the play button and choose Create_Movie. This will add "New Duplication Movie" from the variable "newMovie".
+1. Click on the play button run the query ```Create_Movie```. This will add "New Duplication Movie" from the variable "newMovie".
 2. Do the same again.
-3. Now choose Movies_List and you should see the following in the results.
+3. Now choose ```Movies_List``` and you should see the following in the results.
 ![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/c9b24876-85b7-492a-8205-81324de790c5)
 
 Notice how the "New Duplication Movie" can be added twice without the same id. To remove "home" and see the id in "movies_list":
@@ -143,5 +143,16 @@ query Movies_List {
     }
 }
 ```
+2. Confirm that the id for both instances of "New Duplication Movie" are different.
+![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/342951f0-21d1-4f50-a93e-5264c9522599)
+
+Next objective is to update an existing movie at id: 17
+1. Confirm that the variables has "updateMovie" like so
+![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/228c6efd-d8d9-408a-b6ab-9f426570c580)
+2. Run the query ```Update_Movie```
+3. Confirm the name of movie has changed for id: 17
+![image](https://github.com/nigelliudy/OleansMovies/assets/166240092/b7d4c5a9-22aa-44e0-9218-c73ca6b75b7b)
+
+
 
 
